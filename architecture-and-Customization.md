@@ -1,16 +1,16 @@
-# goim architecture ( original design ) 架构说明
+# goim architecture ( original design )  
 
 
-### 1. goim original design architecture 原始架构设计
+### 1. goim original design architecture  
 
  ![original architecture](https://github.com/tsingson/goim/blob/master/docs/goim-architecture-0.png)
 
-### 2. more detail 架构细节(内部组件)
+### 2. more detail ( logic unit and interface )
 
  ![architecture degail ( original )](https://github.com/tsingson/goim/blob/master/docs/goim-architecture-1.png)
 
 
-### 3. goim Customization for your need 自行定制扩展
+### 3. goim Customization for your need  
 
 ![architecture degail ( original )](https://github.com/tsingson/goim/blob/master/docs/goim-architecture-2.png)
 
@@ -18,6 +18,13 @@
 
 #### 1. instance message storage hooks
 code in /internal/logic/dao/kafka.go
+
+> please note:
+> 
+> below source code in [https://github.com/Terry-Mao/goim](https://github.com/Terry-Mao/goim) 
+>
+> not in my repo [https://github.com/tsingson/goim](https://github.com/tsingson/goim)
+
 ```
 // PushMsg push a message to databus.
 func (d *Dao) PushMsg(c context.Context, op int32, server string, keys []string, msg []byte) (err error) {
@@ -53,6 +60,13 @@ func (d *Dao) PushMsg(c context.Context, op int32, server string, keys []string,
 
 #### 2. user manage hooks
 code in /internal/logic/conn.go
+
+> please note:
+>
+> below source code in [https://github.com/Terry-Mao/goim](https://github.com/Terry-Mao/goim) 
+>
+> not in my repo [https://github.com/tsingson/goim](https://github.com/tsingson/goim)
+
 ```
 
 // Connect connected a conn.
@@ -103,5 +117,5 @@ func (l *Logic) Connect(c context.Context, server, cookie string, token []byte) 
 ```
 
 
-
+this wiki page create by [tsingson](https://github.com/tsingson) at china shenzhen, 2019/04/21
 
