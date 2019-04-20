@@ -6,6 +6,13 @@
 ![original architecture](https://raw.githubusercontent.com/Terry-Mao/goim/master/docs/arch.png)
 
   我重绘了这张图, 把各网元, 及外部网元关系标示完整一些
+> 注意:
+>
+> 1. comet / job / logic 支持多实例部署, 这是 goim 分布式架构设计的精粹
+>
+> 2. goim 采用 [bilibili/discovery](https://github.com/bilibili/discovery) 实现注册/发布, 从而实现分布式路由与动态调度, 相关细节参看 [bilibili/discovery](https://github.com/bilibili/discovery) 文档, 以及 [Netflix/eureka](https://github.com/Netflix/eureka) 原始设计文档
+>
+> 3. 配置 discovery 时, 注意 region / zone / env 的相互匹配对应关系
 
  ![original architecture](https://github.com/tsingson/goim/blob/master/docs/goim-architecture-0.png)
 
