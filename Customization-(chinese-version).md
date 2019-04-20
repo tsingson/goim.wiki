@@ -101,6 +101,9 @@ func (l *Logic) Connect(c context.Context, server, cookie string, token []byte) 
         //  1. 调用用户管理模块( 比如 UMS)  检查 mid ( 会员ID / 用户 ID ) 是否存在
         //  2. 检查用户与 room 的权限关系
         //
+        // 补充: 一般来说, goim 就作为一个即时消息服务, 用户注册/用户认证等业务应该由 goim 以外的网元或子系统完成
+        // 这里的 HOOKS 只要提供一个与用户管理子系统/会话管理子系统的相应接口调用就可以了
+        //
 
 
         // 会话管理 HOOKS
